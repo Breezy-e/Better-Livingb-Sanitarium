@@ -1,0 +1,24 @@
+{
+  "short_name": "Better Living",
+  "name": "Better Living Sanitarium Management",
+  "description": "High-density management and clinical operations console for Better Living Sanitarium.",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.jpg",
+      "type": "image/jpeg",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f8fafc",
+  "theme_color": "#047857",
+  "display": "standalone",
+  "orientation": "any",
+  "scope": "/"
+}

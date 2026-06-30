@@ -1,0 +1,6 @@
+{
+  "name": "Better Living Sanitarium Management System",
+  "description": "A comprehensive, privacy-first desktop-style management system for patient files, medical records, herbal inventories, and billing at Better Living Sanitarium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
